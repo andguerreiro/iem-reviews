@@ -24,11 +24,19 @@ As ponteiras são rígidas, e a vedação com a ponteira original é moderada.
 
 ### Pontos fortes
 
-- Carcaça bem acabada, em liga de alumínio com usinagem CNC (10 g por lado).
-- Vocais, timbre e pratos naturais, com conjunto coeso e sem fadiga.
-- Bumbo e baixo pesados e distinguíveis, com imaging preciso e riffs rápidos definidos.
+- Carcaça bem acabada em liga de alumínio com usinagem CNC (10 g por lado).
+- Vocais naturais.
+- Timbre natural.
+- Pratos naturais.
+- Conjunto coeso.
+- Sem fadiga auditiva ao longo da sessão.
+- Bumbo e baixo pesados.
+- Boa distinção entre bumbo e baixo.
+- Imaging preciso.
+- Riffs rápidos definidos.
 
 ### Pontos fracos
 
 - O diâmetro do bocal com o filtro (6,3 mm) incomoda meu canal auditivo direito.
-- Ponteiras rígidas, com vedação apenas moderada.
+- Ponteiras rígidas.
+- Vedação apenas moderada.

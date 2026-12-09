@@ -25,14 +25,26 @@ As ponteiras são rígidas, e a vedação com a ponteira original é moderada.
 ### Pontos fortes
 
 - Fácil de encontrar em estoque local.
-- Carcaça bem construída (resina e metal, 8 g por lado) e confortável na minha orelha.
-- Vocais e pratos naturais, bumbo e baixo com peso moderado e conjunto coeso.
-- Imaging preciso e palco com largura moderada.
+- Carcaça bem construída (resina e metal, 8 g por lado).
+- Confortável na orelha.
+- Vocais naturais.
+- Pratos naturais.
+- Bumbo e baixo com peso moderado.
+- Conjunto coeso.
+- Imaging preciso.
+- Palco com largura moderada.
 
 ### Pontos fracos
 
-- Cabo pouco flexível, sem ajuste de altura e com tendência a manter a memória depois de enrolado.
+- Cabo pouco flexível.
+- Cabo sem ajuste de altura.
+- Cabo com tendência a manter memória de formato depois de enrolado.
 - Carcaça grossa por causa dos 2 drivers em linha (8 mm + 10 mm) de cada lado.
-- Riffs rápidos borrados, guitarras magras e leves e separação apenas parcial entre bumbo e baixo.
-- Solos ásperos, palco plano e fadiga leve ao longo da sessão.
-- Ponteiras rígidas, com vedação apenas moderada.
+- Riffs rápidos borrados.
+- Guitarras magras e leves.
+- Separação apenas parcial entre bumbo e baixo.
+- Solos ásperos.
+- Palco plano.
+- Fadiga auditiva leve ao longo da sessão.
+- Ponteiras rígidas.
+- Vedação apenas moderada.

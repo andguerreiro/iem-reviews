@@ -25,13 +25,24 @@ As ponteiras são rígidas, e a vedação com a ponteira original é moderada.
 ### Pontos fortes
 
 - Fácil de encontrar em estoque local.
-- Leve e confortável, com 2 g por lado.
+- Leve (2 g por lado).
+- Confortável no uso.
 
 ### Pontos fracos
 
-- Cabo fixo com microfonia incômoda e sem ajuste de altura.
-- Graves exagerados, falta de médios e pratos brilhantes demais, que sobram no conjunto.
-- Vocais recuados e guitarras magras e leves.
-- Timbre artificial, dinâmica contida e solos estridentes, com fadiga perceptível ao longo da sessão.
-- Palco estreito e plano, com imaging parcial.
-- Ponteiras rígidas, com vedação apenas moderada.
+- Cabo fixo.
+- Microfonia incômoda.
+- Sem ajuste de altura.
+- Graves exagerados.
+- Falta de médios.
+- Pratos brilhantes demais.
+- Vocais recuados.
+- Guitarras magras e leves.
+- Timbre artificial.
+- Dinâmica contida.
+- Solos estridentes.
+- Fadiga perceptível ao longo da sessão.
+- Palco estreito e plano.
+- Imaging parcial.
+- Ponteiras rígidas.
+- Vedação apenas moderada.

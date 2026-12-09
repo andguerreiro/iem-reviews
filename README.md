@@ -24,8 +24,8 @@ Tudo aqui é opinião pessoal:
 
 - PC com Linux e PipeWire, Tidal em FLAC 16 bits / 44,1 kHz sem normalização de volume (mantida desligada para preservar a masterização original e a previsibilidade do volume fixo), DAC GraveAudio DA06 (CX31993), sem EQ.
 - Sempre o cabo original de cada IEM.
-- Sempre ponteiras de **silicone**, tamanho M (~12 mm).
-- A vedação é conferida ao colocar o fone, antes de começar a escuta.
+- Sempre as ponteiras originais de **silicone**, tamanho M (~12 mm), que é o que veda melhor meu canal auditivo sem pressionar.
+- A vedação é conferida ao colocar o fone, abrindo e fechando a boca.
 
 ## Como avalio
 

@@ -24,11 +24,17 @@ As ponteiras de abertura maior são muito macias, e as de abertura menor são ma
 
 ### Pontos fortes
 
-- Vocais, timbre e pratos naturais, sem sibilância e sem fadiga.
-- Camadas distintas em trechos densos e imaging preciso.
-- Boa vedação e carcaça de resina bem acabada, com 4 g por lado.
+- Vocais naturais.
+- Timbre natural.
+- Pratos naturais.
+- Ausência de sibilância.
+- Sem fadiga auditiva ao longo da sessão.
+- Camadas distintas em trechos densos.
+- Imaging preciso.
+- Boa vedação.
+- Carcaça de resina bem acabada (4 g por lado).
 
 ### Pontos fracos
 
-- Carcaça levemente acima do tamanho da minha orelha direita, gerando leve desconforto após 1 hora de uso.
+- Carcaça levemente acima do tamanho da minha orelha direita (gera leve desconforto após 1 hora de uso).
 - Cabo grosso para o meu gosto.

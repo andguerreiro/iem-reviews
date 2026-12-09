@@ -24,14 +24,22 @@ As ponteiras são rígidas, e a vedação com a ponteira original é moderada.
 
 ### Pontos fortes
 
-- Carcaça de liga de zinco compacta, confortável e bem acabada (7 g por lado).
-- Bumbo e baixo pesados e bem distinguíveis.
-- Vocais limpo e gutural naturais, timbre natural e conjunto coeso.
-- Imaging preciso e palco com largura e profundidade moderadas.
+- Carcaça de liga de zinco compacta e bem acabada (7 g por lado).
+- Confortável no uso.
+- Bumbo e baixo pesados.
+- Boa distinção entre bumbo e baixo.
+- Vocais limpo e gutural naturais.
+- Timbre natural.
+- Conjunto coeso.
+- Imaging preciso.
+- Palco com largura e profundidade moderadas.
 
 ### Pontos fracos
 
 - Bocal de latão que pode oxidar com o tempo.
 - Vocal lírico recuado.
-- Pratos brilhantes, solos ásperos e fadiga leve ao longo da sessão.
-- Ponteiras rígidas, com vedação apenas moderada.
+- Pratos brilhantes.
+- Solos ásperos.
+- Fadiga auditiva leve ao longo da sessão.
+- Ponteiras rígidas.
+- Vedação apenas moderada.

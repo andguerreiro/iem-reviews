@@ -31,7 +31,7 @@ Tudo aqui é opinião pessoal:
 
 1. Escuto as músicas **inteiras**, na ordem da tabela, mantendo o volume definido no início da primeira faixa.
 2. Anoto no [template](template.md) durante a escuta seguindo essas [orientações](orientacoes.md).
-3. O texto corrido é escrito com ajuda do Gemini (versão gratuita) a partir das minhas anotações.
+3. O texto corrido e o resumo é escrito com ajuda do Gemini (versão gratuita, sem login) a partir das minhas anotações.
 4. As medidas são feitas com balança e paquímetro digitais. O peso é de um lado só, sem o cabo (quando possível) e sem as ponteiras.
 
 Cada review tem 3 blocos: **Som**, **Uso** e **Resumo** (pontos fortes e fracos).

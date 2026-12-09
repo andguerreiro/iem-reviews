@@ -24,12 +24,20 @@ As ponteiras são muito macias e ainda têm um filtro de tecido dentro. A vedaç
 
 ### Pontos fortes
 
-- Confortável na minha orelha, boa vedação e apenas 2 g por lado.
-- Camadas distintas em trechos densos e imaging preciso.
-- Bumbo e baixo pesados e bem definidos, com vocal gutural natural.
+- Confortável na orelha.
+- Boa vedação.
+- Leve (2 g por lado).
+- Camadas distintas em trechos densos.
+- Imaging preciso.
+- Bumbo e baixo pesados.
+- Boa distinção entre bumbo e baixo.
+- Vocal gutural natural.
 
 ### Pontos fracos
 
-- Conexão proprietária dificulta trocar o cabo, e o ajuste de altura escorrega.
-- Pratos e chimbal brilhantes demais, com sibilância perceptível e fadiga leve ao longo da sessão.
+- Conexão proprietária dificulta a troca do cabo.
+- Ajuste de altura escorrega.
+- Pratos e chimbal brilhantes demais.
+- Sibilância perceptível.
+- Fadiga auditiva leve ao longo da sessão.
 - Vocais limpo e lírico recuados.

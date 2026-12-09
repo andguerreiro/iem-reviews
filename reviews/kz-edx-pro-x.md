@@ -24,14 +24,26 @@ As ponteiras são rígidas, e a vedação com a ponteira original é moderada.
 
 ### Pontos fortes
 
-- Leve e confortável, com 3 g por lado e bom encaixe na minha orelha.
-- Bumbo e baixo pesados, com vocal gutural natural.
-- Imaging preciso e palco com largura moderada.
+- Leve (3 g por lado).
+- Confortável, com bom encaixe na orelha.
+- Bumbo e baixo pesados.
+- Vocal gutural natural.
+- Imaging preciso.
+- Palco com largura moderada.
 
 ### Pontos fracos
 
-- Cabo pouco flexível, sem ajuste de altura e com tendência a manter a memória depois de enrolado.
-- Vocais lírico e limpo recuados e guitarras magras.
-- Pratos brilhantes e solos estridentes, com graves e agudos se destacando no conjunto e fadiga leve ao longo da sessão.
-- Timbre artificial, dinâmica contida e palco plano.
-- Ponteiras rígidas, com vedação apenas moderada.
+- Cabo pouco flexível.
+- Cabo sem ajuste de altura.
+- Cabo com tendência a manter a memória depois de enrolado.
+- Vocais lírico e limpo recuados.
+- Guitarras magras.
+- Pratos brilhantes.
+- Solos estridentes.
+- Graves e agudos se destacando demais no conjunto.
+- Fadiga auditiva leve ao longo da sessão.
+- Timbre artificial.
+- Dinâmica contida.
+- Palco plano.
+- Ponteiras rígidas.
+- Vedação apenas moderada.
